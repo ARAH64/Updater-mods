@@ -1,17 +1,18 @@
-20260809
+20261202
 10
-4 + 4 x (4 + 2) / 8 = 
-Here is your cookie.
-Learn more basic math cutie.
+Which creature has no brain?
+Congratulations
+DisCongratulations ><
 6
 {
-6. 0
-6. 0
-9. 0
-7. 1
-10. 0
-12. 0
+Crab. 0
+Octopus. 0
+Jellyfish. 1
+Starfish. 0
+Moonfish. 0
+Asking for PW. 1
 }
+Find out: https://en.wikipedia.org/wiki/Jellyfish
 <config>
 0
 0
