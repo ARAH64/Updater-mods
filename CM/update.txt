@@ -1,0 +1,14 @@
+2.53
+Cheat Menu New Version Available
+CheatMenu has a new updates:
+{
+- Custom skin with custom texdb(.img and texture cache)
+- Animation tab is now available
+- Update music player
+- There will be support for Vice City v1.12 64bit
+- And so much more features and fixes
+}
+Preview/Download
+https://youtu.be/jVwKao68hJQ
+<config>
+1
