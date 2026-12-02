@@ -1,8 +1,8 @@
 2.53
 Cheat Menu New Version Available
-CheatMenu has a new updates:
+CheatMenu has a new update v2.53:
 {
-- Custom skin with custom texdb(.img and texture cache)
+- Custom skin with custom texdb(cstmskin.img & cstmskin.txt)
 - Animation tab is now available
 - Update music player
 - There will be support for Vice City v1.12 64bit
