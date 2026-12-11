@@ -1,0 +1,8 @@
+1.0
+Cheat Menu New Version Available
+CheatMenu has a new update v1.0:
+{
+
+}
+<config>
+0
